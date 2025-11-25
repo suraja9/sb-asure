@@ -1,0 +1,785 @@
+.about-us-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   HERO SECTION - Clean & Professional
+   ============================================ */
+.about-hero {
+  position: relative;
+  background: linear-gradient(135deg, #2196F3 0%, #1565C0 100%);
+  color: white;
+  padding: 140px 20px 100px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.about-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M 100 0 L 0 0 0 100" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+  opacity: 0.3;
+}
+
+.hero-animated-bg {
+  display: none; /* Remove floating shapes for cleaner look */
+}
+
+.about-hero-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 20px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  background: #4CAF50;
+  border-radius: 50%;
+}
+
+.about-hero-title {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 25px;
+  letter-spacing: -1px;
+}
+
+.title-line-1,
+.title-line-2,
+.title-line-3 {
+  display: block;
+}
+
+.gradient-text {
+  color: #4CAF50;
+}
+
+.about-hero-subtitle {
+  font-size: clamp(1.125rem, 2vw, 1.375rem);
+  font-weight: 400;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.hero-stats-preview {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.preview-stat {
+  text-align: center;
+}
+
+.preview-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 5px;
+  color: white;
+}
+
+.preview-label {
+  font-size: 0.875rem;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.hero-wave-divider {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  z-index: 2;
+}
+
+.hero-wave-divider svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ============================================
+   STORY SECTION - Clean Timeline
+   ============================================ */
+.story-section {
+  padding: 100px 20px;
+  background: #ffffff;
+}
+
+.story-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.story-label {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #2196F3;
+  margin-bottom: 20px;
+}
+
+.story-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 50px;
+  line-height: 1.2;
+}
+
+.highlight-accent {
+  color: #4CAF50;
+}
+
+.story-timeline {
+  position: relative;
+  padding-left: 40px;
+}
+
+.story-timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, #2196F3 0%, #4CAF50 100%);
+  border-radius: 2px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+  padding-left: 30px;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -36px;
+  top: 5px;
+  width: 14px;
+  height: 14px;
+  background: #2196F3;
+  border: 3px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.2);
+}
+
+.timeline-year {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #2196F3;
+  margin-bottom: 10px;
+}
+
+.timeline-content h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.timeline-content p {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.7;
+}
+
+.story-right {
+  position: sticky;
+  top: 120px;
+}
+
+.story-card-glass {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 50px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  position: relative;
+}
+
+.story-card-content h3 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 25px;
+}
+
+.story-card-content p {
+  font-size: 1.125rem;
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.story-features {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.story-feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.story-feature svg {
+  width: 20px;
+  height: 20px;
+  color: #4CAF50;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   MISSION & VISION - Clean Cards
+   ============================================ */
+.mission-vision-section {
+  padding: 100px 20px;
+  background: #f8fafc;
+}
+
+.mv-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mv-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.mv-label {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #2196F3;
+  margin-bottom: 20px;
+}
+
+.mv-title {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  color: #1a1a1a;
+  line-height: 1.2;
+}
+
+.mv-cards-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.mv-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: white;
+  border: 1px solid #e2e8f0;
+}
+
+.mv-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.mv-card-bg {
+  display: none;
+}
+
+.mv-card-content {
+  padding: 50px 40px;
+  text-align: center;
+}
+
+.mv-icon-wrapper {
+  margin-bottom: 30px;
+}
+
+.mv-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mission-icon-modern {
+  background: #e3f2fd;
+  color: #2196F3;
+}
+
+.vision-icon-modern {
+  background: #e8f5e9;
+  color: #4CAF50;
+}
+
+.mv-icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.mv-card-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 25px;
+}
+
+.mv-card-text {
+  font-size: 1.125rem;
+  color: #666;
+  line-height: 1.8;
+}
+
+.mv-card-accent {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: #2196F3;
+}
+
+.vision-card-modern .mv-card-accent {
+  background: #4CAF50;
+}
+
+/* ============================================
+   VALUES SECTION - Clean Grid
+   ============================================ */
+.values-section-modern {
+  padding: 100px 20px;
+  background: #ffffff;
+}
+
+.values-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.values-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.values-label {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #2196F3;
+  margin-bottom: 20px;
+}
+
+.values-title {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.values-subtitle {
+  font-size: 1.125rem;
+  color: #666;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.values-grid-modern {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.value-card-modern {
+  position: relative;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 40px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.value-card-modern:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+  border-color: #2196F3;
+}
+
+.value-card-modern::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--accent-color, #2196F3);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+  border-radius: 16px 16px 0 0;
+}
+
+.value-card-modern:hover::before {
+  transform: scaleX(1);
+}
+
+.value-card-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.value-icon-modern {
+  width: 70px;
+  height: 70px;
+  background: var(--accent-color, #2196F3);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin: 0 auto 25px;
+  transition: transform 0.3s ease;
+}
+
+.value-card-modern:hover .value-icon-modern {
+  transform: scale(1.05);
+}
+
+.value-icon-modern svg {
+  width: 35px;
+  height: 35px;
+}
+
+.value-title-modern {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.value-desc-modern {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.7;
+}
+
+.value-card-glow {
+  display: none;
+}
+
+/* ============================================
+   STATISTICS SECTION - Clean Dark
+   ============================================ */
+.stats-section-modern {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #1565C0 0%, #2196F3 100%);
+  position: relative;
+}
+
+.stats-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.stats-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.stats-title {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  color: white;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.stats-subtitle {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.stats-grid-modern {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.stat-card-modern {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.stat-card-modern:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.stat-icon-modern {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 20px;
+  color: white;
+  opacity: 0.9;
+}
+
+.stat-icon-modern svg {
+  width: 100%;
+  height: 100%;
+}
+
+.stat-number-modern {
+  font-size: clamp(2.5rem, 3vw, 3.5rem);
+  font-weight: 800;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.stat-label-modern {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.stat-desc-modern {
+  font-size: 0.9375rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ============================================
+   WHY CHOOSE US - Clean Cards
+   ============================================ */
+.why-choose-section-modern {
+  padding: 100px 20px;
+  background: #f8fafc;
+}
+
+.why-choose-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.why-choose-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.why-choose-label {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #2196F3;
+  margin-bottom: 20px;
+}
+
+.why-choose-title {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.why-choose-subtitle {
+  font-size: 1.125rem;
+  color: #666;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.why-choose-grid-modern {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.why-choose-card-modern {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.why-choose-card-modern:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+  border-color: #2196F3;
+}
+
+.why-choose-card-modern::before {
+  display: none;
+}
+
+.why-choose-card-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #2196F3 0%, #1565C0 100%);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-bottom: 25px;
+  transition: transform 0.3s ease;
+}
+
+.why-choose-card-modern:hover .why-choose-card-icon {
+  transform: scale(1.05);
+}
+
+.why-choose-card-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.why-choose-card-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.why-choose-card-desc {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 1024px) {
+  .story-container {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .story-right {
+    position: static;
+  }
+
+  .mv-cards-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid-modern,
+  .stats-grid-modern,
+  .why-choose-grid-modern {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 120px 20px 80px;
+  }
+
+  .hero-stats-preview {
+    gap: 40px;
+  }
+
+  .story-section,
+  .mission-vision-section,
+  .values-section-modern,
+  .stats-section-modern,
+  .why-choose-section-modern {
+    padding: 80px 20px;
+  }
+
+  .values-grid-modern,
+  .stats-grid-modern,
+  .why-choose-grid-modern {
+    grid-template-columns: 1fr;
+  }
+
+  .mv-card-content {
+    padding: 40px 30px;
+  }
+
+  .story-card-glass {
+    padding: 40px 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero {
+    padding: 100px 20px 60px;
+  }
+
+  .hero-stats-preview {
+    gap: 30px;
+  }
+
+  .preview-number {
+    font-size: 2rem;
+  }
+
+  .story-timeline {
+    padding-left: 30px;
+  }
+
+  .timeline-item {
+    padding-left: 20px;
+  }
+}

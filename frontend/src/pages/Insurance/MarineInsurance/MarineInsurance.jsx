@@ -1,0 +1,288 @@
+import { useState } from 'react';
+import Navbar from '../../../components/Navbar/Navbar';
+import Footer from '../../../components/Footer/Footer';
+import InsuranceForm from '../../../components/InsuranceForm/InsuranceForm';
+import './MarineInsurance.css';
+
+function MarineInsurance() {
+  const [isFormOpen, setIsFormOpen] = useState(false);
+
+  return (
+    <div className="insurance-page marine-insurance-page">
+      <Navbar />
+      <InsuranceForm 
+        isOpen={isFormOpen} 
+        onClose={() => setIsFormOpen(false)} 
+        insuranceType="Marine Insurance"
+      />
+
+      {/* Hero Section - Redesigned */}
+      <section className="marine-hero-new">
+        <div className="hero-background">
+          <div className="hero-gradient-mesh"></div>
+          <div className="floating-shapes">
+            <div className="shape shape-1"></div>
+            <div className="shape shape-2"></div>
+            <div className="shape shape-3"></div>
+          </div>
+        </div>
+
+        <div className="hero-container-new">
+          <div className="hero-content-new">
+            <div className="hero-badge">
+              <span className="badge-icon">🚢</span>
+              <span>Trusted by 5,000+ Businesses</span>
+            </div>
+            
+            <h1 className="hero-title-new">
+              <span className="title-line-1">Protect Your</span>
+              <span className="title-line-2">
+                <span className="gradient-text">Cargo & Shipments</span>
+                <span className="title-accent"> Forever</span>
+              </span>
+            </h1>
+            
+            <p className="hero-description">
+              Secure your valuable shipments. From sea to air to land transport—we ensure your cargo is fully covered with comprehensive protection worldwide.
+            </p>
+
+            <div className="hero-stats">
+              <div className="stat-item">
+                <div className="stat-number">100+</div>
+                <div className="stat-label">Countries Covered</div>
+              </div>
+              <div className="stat-divider"></div>
+              <div className="stat-item">
+                <div className="stat-number">10 Days</div>
+                <div className="stat-label">Claim Settlement</div>
+              </div>
+              <div className="stat-divider"></div>
+              <div className="stat-item">
+                <div className="stat-number">24/7</div>
+                <div className="stat-label">Expert Support</div>
+              </div>
+            </div>
+
+            <div className="hero-cta-group">
+              <button className="btn-hero-primary" onClick={() => setIsFormOpen(true)}>
+                <span>Get Your Free Quote</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </button>
+              <button className="btn-hero-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>Watch How It Works</span>
+              </button>
+            </div>
+          </div>
+
+          <div className="hero-visual-new">
+            <div className="insurance-card-3d">
+              <div className="card-header">
+                <div className="card-icon">📦</div>
+                <div>
+                  <div className="card-title">Cargo Shield Premium</div>
+                  <div className="card-subtitle">Active Policy</div>
+                </div>
+              </div>
+              <div className="card-coverage">
+                <div className="coverage-amount">₹5 Crores</div>
+                <div className="coverage-label">Coverage Amount</div>
+                  </div>
+              <div className="card-details">
+                <div className="detail-item">
+                  <span className="detail-label">Premium</span>
+                  <span className="detail-value">₹85,000/year</span>
+                </div>
+                <div className="detail-item">
+                  <span className="detail-label">Coverage</span>
+                  <span className="detail-value">All Risk</span>
+                </div>
+              </div>
+              <div className="card-benefits">
+                <div className="benefit-tag">Transit Cover</div>
+                <div className="benefit-tag">Warehouse Cover</div>
+                <div className="benefit-tag">International</div>
+              </div>
+            </div>
+            <div className="floating-elements">
+              <div className="float-element float-1">✓ All Risk Coverage</div>
+              <div className="float-element float-2">✓ Global Protection</div>
+              <div className="float-element float-3">✓ Quick Claims</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Section */}
+      <section className="why-choose-section">
+        <div className="container-new">
+          <div className="section-intro">
+            <span className="section-label">Why Marine Insurance?</span>
+            <h2 className="section-title-new">Your Cargo's Complete Protection</h2>
+            <p className="section-description">
+              Marine insurance isn't just about risks—it's about ensuring your cargo is fully protected during transit, giving you peace of mind.
+            </p>
+          </div>
+
+          <div className="features-grid-new">
+            <div className="feature-card-new">
+              <div className="feature-icon-wrapper">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </div>
+              <h3>Transit Coverage</h3>
+              <p>Protection during all modes of transport—sea, air, road, and rail.</p>
+              </div>
+
+            <div className="feature-card-new">
+              <div className="feature-icon-wrapper">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                  </svg>
+                </div>
+                <h3>Warehouse Coverage</h3>
+              <p>Protection even when goods are stored—complete coverage.</p>
+              </div>
+
+            <div className="feature-card-new">
+              <div className="feature-icon-wrapper">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+              <h3>Quick Claims</h3>
+              <p>Fast settlement for cargo losses—get back to business quickly.</p>
+            </div>
+
+            <div className="feature-card-new">
+              <div className="feature-icon-wrapper">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3>International Coverage</h3>
+              <p>Protection for imports and exports worldwide—global reach.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Benefits Section - Redesigned */}
+      <section className="benefits-section-new">
+        <div className="container-new">
+          <div className="benefits-header">
+            <h2 className="benefits-title">Comprehensive Protection for Every Need</h2>
+            <p className="benefits-subtitle">Choose the coverage that matches your cargo's unique requirements</p>
+          </div>
+
+          <div className="benefits-grid-new">
+            <div className="benefit-card-new">
+              <div className="benefit-number">01</div>
+              <div className="benefit-content">
+              <h3>All Risk Coverage</h3>
+                <p>Comprehensive protection against all perils during transit ensuring your cargo is fully protected.</p>
+                <div className="benefit-highlight">Complete Transit Protection</div>
+              </div>
+            </div>
+
+            <div className="benefit-card-new">
+              <div className="benefit-number">02</div>
+              <div className="benefit-content">
+              <h3>Multi-Modal Transport</h3>
+                <p>Coverage for sea, air, road, and rail transportation, covering all transport modes.</p>
+                <div className="benefit-highlight">All Transport Modes</div>
+              </div>
+            </div>
+
+            <div className="benefit-card-new">
+              <div className="benefit-number">03</div>
+              <div className="benefit-content">
+                <h3>Warehouse to Warehouse</h3>
+                <p>Coverage from origin warehouse to destination, ensuring complete protection.</p>
+                <div className="benefit-highlight">End-to-End Coverage</div>
+              </div>
+            </div>
+
+            <div className="benefit-card-new">
+              <div className="benefit-number">04</div>
+              <div className="benefit-content">
+              <h3>Customized Policies</h3>
+                <p>Tailored coverage based on your cargo type, ensuring perfect fit for your needs.</p>
+                <div className="benefit-highlight">Tailored Solutions</div>
+              </div>
+            </div>
+
+            <div className="benefit-card-new">
+              <div className="benefit-number">05</div>
+              <div className="benefit-content">
+              <h3>International Coverage</h3>
+                <p>Protection for imports and exports worldwide, covering global shipments.</p>
+                <div className="benefit-highlight">Global Protection</div>
+              </div>
+            </div>
+
+            <div className="benefit-card-new">
+              <div className="benefit-number">06</div>
+              <div className="benefit-content">
+              <h3>Expert Support</h3>
+                <p>Dedicated assistance for claims and documentation, ensuring smooth processing.</p>
+                <div className="benefit-highlight">24/7 Expert Help</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section - Redesigned */}
+      <section className="cta-section-new">
+        <div className="cta-background">
+          <div className="cta-gradient"></div>
+        </div>
+        <div className="container-new">
+          <div className="cta-content-new">
+            <div className="cta-text">
+              <h2>Ready to Protect Your Cargo?</h2>
+              <p>Get a personalized marine insurance plan designed specifically for your unique cargo, transport routes, and budget. Our expert advisors will guide you every step of the way.</p>
+              <div className="cta-features">
+                <div className="cta-feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Free Consultation</span>
+                </div>
+                <div className="cta-feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Customized Plans</span>
+                </div>
+                <div className="cta-feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Instant Quotes</span>
+                </div>
+              </div>
+          </div>
+            <button className="btn-cta-primary" onClick={() => setIsFormOpen(true)}>
+              <span>Get Your Free Quote Now</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </button>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+}
+
+export default MarineInsurance;

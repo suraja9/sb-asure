@@ -1,0 +1,116 @@
+/* Get in Touch Section */
+.get-in-touch-section {
+  background: linear-gradient(180deg, #e3f2fd 0%, #f3e5f5 50%, #ffffff 100%);
+  padding: 5rem 2rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.get-in-touch-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  padding: 4rem 3rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.get-in-touch-content {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.get-in-touch-title {
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.get-in-touch-subtitle {
+  font-size: 1.125rem;
+  color: #4a4a4a;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.get-in-touch-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-start-now {
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 2px 8px rgba(33, 150, 243, 0.3);
+}
+
+.btn-start-now:hover {
+  background-color: #1976D2;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.4);
+}
+
+.btn-contact-us {
+  background-color: white;
+  color: #1a1a1a;
+  border: 1px solid #d1d5db;
+  padding: 1rem 2.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-contact-us:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .get-in-touch-section {
+    padding: 3rem 1rem;
+  }
+
+  .get-in-touch-container {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .get-in-touch-title {
+    font-size: 1.75rem;
+  }
+
+  .get-in-touch-subtitle {
+    font-size: 1rem;
+  }
+
+  .get-in-touch-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-start-now,
+  .btn-contact-us {
+    width: 100%;
+  }
+}
+
